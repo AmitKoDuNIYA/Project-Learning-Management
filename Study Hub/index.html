@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub - Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Header & Navigation -->
+  <header class="header">
+    <h1>StudyHub</h1>
+    <nav class="nav">
+      <a href="#courses">Courses</a>
+      <a href="#media">Multimedia</a>
+      <a href="#resources">Resources</a>
+      <a href="#notices">Notices</a>
+    </nav>
+  </header>
+
+  <!-- 2. Main Content + Sidebar Container -->
+  <div class="container">
+
+    <!-- Main Learning Content -->
+    <main class="main-content">
+
+      <!-- Section 1: Courses & Modules -->
+      <section id="courses" class="section">
+        <h2>Core Courses &amp; Modules</h2>
+        <p>Explore semester courses, weekly study topics, and official reference materials.</p>
+
+        <div class="course-grid">
+          <!-- Featured Course (Spans 2 columns on desktop) -->
+          <article class="card featured">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700" alt="Laptop screen displaying clean HTML5 and CSS3 source code">
+            <div class="card-body">
+              <h3>Full-Stack Web Development (Week 1)</h3>
+              <p>Build accessible, responsive web pages using semantic HTML5 elements, CSS Flexbox, and CSS Grid layouts.</p>
+              <ul>
+                <li>Module 1: Semantic HTML5 &amp; Multimedia Elements</li>
+                <li>Module 2: Responsive Layouts with Flexbox &amp; Grid</li>
+              </ul>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">Open HTML5 Documentation</a>
+            </div>
+          </article>
+
+          <!-- Course 2 -->
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500" alt="Programming algorithms written in a dark code editor">
+            <div class="card-body">
+              <h3>Programming Fundamentals</h3>
+              <p>Understand variables, control flow, loops, and modular functions through guided lab exercises.</p>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">View Programming Notes</a>
+            </div>
+          </article>
+
+          <!-- Course 3 -->
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=500" alt="Relational database schema diagrams and SQL query notes">
+            <div class="card-body">
+              <h3>Database Management Systems</h3>
+              <p>Design normalized database tables, define primary keys, and write structured SQL queries.</p>
+              <a href="https://www.w3schools.com/sql/" target="_blank" rel="noopener">Access SQL Reference</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Multimedia Content (<figure>, <figcaption>, <video>, <audio>) -->
+      <section id="media" class="section">
+        <h2>Multimedia Lectures &amp; Audio Samples</h2>
+        <p>Watch a short natural science time-lapse (under 1 minute) and listen to an accompanying audio clip.</p>
+
+        <figure class="media-box">
+          <video controls preload="metadata" crossorigin="anonymous" poster="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=700">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+            Your browser does not support the HTML5 video element.
+          </video>
+          <figcaption>Figure 1: Botanical Science Time-Lapse — Flower Blooming Observation (5 seconds).</figcaption>
+        </figure>
+
+        <article class="media-box">
+          <h3>Biology &amp; Acoustics Audio Sample</h3>
+          <p>Play a short digital audio recording demonstrating HTML5 native audio playback (2 seconds).</p>
+          <audio controls preload="metadata" crossorigin="anonymous">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+            Your browser does not support the HTML5 audio element.
+          </audio>
+        </article>
+      </section>
+
+      <!-- Section 3: Additional Study Materials -->
+      <section id="resources" class="section">
+        <h2>Academic Study Materials</h2>
+        <p>Use these official documentation links and validation tools while completing your workshop labs:</p>
+        <ul class="resource-list">
+          <li><a href="https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox" target="_blank" rel="noopener">MDN Flexbox Guide</a> — Complete reference for alignment, wrapping, and spacing.</li>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grids" target="_blank" rel="noopener">MDN CSS Grid Guide</a> — Learn multi-column tracks and grid item spanning.</li>
+          <li><a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C Markup Validator</a> — Verify your HTML5 document structure.</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- 3. Sidebar / Secondary Information Area (<aside>) -->
+    <aside id="notices" class="sidebar">
+      <section class="sidebar-box">
+        <h3>Academic Notices</h3>
+        <ul>
+          <li><strong>Friday:</strong> Push Week 1 project to the <code>week1</code> Git branch.</li>
+          <li><strong>Monday:</strong> Practical web lab in Computer Lab 302.</li>
+          <li><strong>Wednesday:</strong> HTML5 &amp; CSS3 responsive layout review.</li>
+        </ul>
+      </section>
+
+      <section class="sidebar-box">
+        <h3>Deployment Steps</h3>
+        <ol>
+          <li>Test layouts on Mobile, Tablet, and Desktop views.</li>
+          <li>Commit and push code to GitHub <code>week1</code> branch.</li>
+          <li>Upload files to <code>~/workshops/week1/</code> via <code>scp</code>.</li>
+        </ol>
+      </section>
+    </aside>
+
+  </div>
+
+  <!-- 4. Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 StudyHub — Student Learning Resource Platform</p>
+  </footer>
+
+</body>
+</html>
